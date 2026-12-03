@@ -9,7 +9,7 @@
 # whole tree is re-rendered and re-committed on every content drift, and editing
 # the remote does not change the render — so the next reconcile overwrites the
 # merged docs and the loop repeats. Landing a doc change durably means changing
-# the generator (`packages/app-shell/src/repo-fleet/scaffold.ts`) in the me.at
+# the generator (`packages/app-shell/src/network/repositories/scaffold.ts`) in the me.at
 # monorepo, not this file and not this repository.
 name: docs refresh
 

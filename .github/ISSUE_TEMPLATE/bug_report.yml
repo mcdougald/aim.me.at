@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        **Never report a security vulnerability here.** See SECURITY.md — email contact@me.at.
+        **Never report a security vulnerability here.** See SECURITY.md — email mcdougald.job@gmail.com.
   - type: textarea
     id: what-happened
     attributes:
